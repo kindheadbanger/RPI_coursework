@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: 'Comfortaa', cursive;
+    background-color: #0d0e19;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+}
+
+.search input {
+    padding: 7px 15px;
+    border-radius: 15px;
+    border: none;
+}
+
+.search-btn {
+    background: #252734;
+    border: none;
+    border-radius: 15px;
+    padding: 7px 15px;
+    cursor: pointer;
+    color: white;
+}
+
+/* PROFILE */
+.profile {
+    background: #181a28;
+    width: 180px;
+    padding: 20px 15px;
+    border-radius: 15px;
+    text-align: center;
+    margin: 20px 50px 0;
+}
+
+.profile img {
+    width: 70px;
+    border-radius: 50%;
+}
+
+.profile button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+    background: #252734;
+    border: none;
+    padding: 7px;
+    border-radius: 12px;
+    color: white;
+}
+
+/* MAIN BUTTONS */
+.top-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.top-buttons button {
+    padding: 10px 25px;
+    border-radius: 15px;
+    border: none;
+    background: #252734;
+    color: white;
+    cursor: pointer;
+}
+
+.top-buttons .active {
+    background: #3b3e53;
+}
+
+/* TITLE */
+h1 {
+    text-align: center;
+    font-size: 42px;
+    margin: 10px 0;
+}
+
+/* FILTERS */
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.filters select {
+    background: #252734;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+/* MOVIE BLOCK */
+.movie {
+    display: flex;
+    background: #2f3242;
+    border-radius: 15px;
+    margin: 20px 50px;
+    padding: 15px;
+    align-items: center;
+}
+
+.movie img {
+    width: 120px;
+    border-radius: 10px;
+    margin-right: 20px;
+}
+
+.movie .info {
+    flex: 1;
+}
+
+.movie .actions button {
+    padding: 7px 15px;
+    background: #45485d;
+    border: none;
+    border-radius: 12px;
+    color: white;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+/* FOOTER */
+footer {
+    background: #181a28;
+    padding: 30px 50px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+
+footer .column {
+    display: flex;
+    flex-direction: column;
+}
+
+.social img {
+    width: 35px;
+    margin-right: 10px;
+}
